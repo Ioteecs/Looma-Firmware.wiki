@@ -1,1 +1,1 @@
-Looma's documentation is available 'here <https://looma-documentation.readthedocs.io/>'_
+Looma's documentation is available `here <https://looma-documentation.readthedocs.io//>`_
